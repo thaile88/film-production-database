@@ -15,7 +15,7 @@ An academic relational database project designed to organize film production, ca
 ## Database Design
 The project report documents **14 tables**: `PRODUCTION_COMPANY`, `DIRECTOR`, `ACTOR`, `GENRE`, `STREAMING_PLATFORM`, `USER`, `FILM`, `EPISODE`, `FILM_DIRECTOR`, `FILM_CAST`, `FILM_GENRE`, `STREAMING_RELEASE`, `USER_WATCH`, and `USER_REVIEW`.
 
-See [`diagrams/database_erd.drawio`](diagrams/database_erd.png) for the editable entity relationship diagram and [`reports/final_report.docx`](reports/final_report.docx) for the detailed data dictionary, design decisions, and results.
+See [`diagrams/database_erd.png`](diagrams/database_erd.png) for the editable entity relationship diagram and [`reports/Film Production and Streaming Management Database System.pdf`](reports/Film Production and Streaming Management Database System.pdf) for the detailed data dictionary, design decisions, and results.
 
 ## SQL Analysis
 The report includes five analytical SQL queries covering release-year trends, director participation, and film budgets, among other questions. The original queries are collected in [`sql/02_analysis_queries.sql`](sql/02_analysis_queries.sql).
